@@ -16,10 +16,6 @@ Entry for the AWS **Full Stack Challenge** (Aug 19–21, 2026).
 - **AI (P2)** — Amazon Bedrock, image → category tag
 - **Infra** — AWS CDK
 
-## Docs
-
-- [`docs/SPEC.md`](docs/SPEC.md) — data model, API surface, screens, out-of-scope list
-
 ## Status
 
-Pre-implementation. See `docs/SPEC.md` for the design.
+Pre-implementation.
